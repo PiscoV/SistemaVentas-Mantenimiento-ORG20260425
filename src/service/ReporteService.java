@@ -37,6 +37,10 @@ public class ReporteService {
             i++;
         }
     }
+    
+    public void mostrarCantidadVentas(int cantidad) {
+    System.out.println("Cantidad de ventas registradas: " + cantidad);
+}
 
     // BUG intencional: si no hay ventas, no informa nada
     public void mostrarResumen() {
